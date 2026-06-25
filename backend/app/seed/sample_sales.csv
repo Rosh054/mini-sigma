@@ -1,0 +1,17 @@
+region,product,category,month,revenue,units_sold
+North,Widget A,Electronics,2025-01,12500,250
+North,Widget B,Electronics,2025-01,9800,196
+South,Gadget X,Home,2025-01,7200,180
+South,Gadget Y,Home,2025-01,5400,135
+East,Widget A,Electronics,2025-02,13200,264
+East,Widget B,Electronics,2025-02,10100,202
+West,Gadget X,Home,2025-02,7600,190
+West,Gadget Y,Home,2025-02,5800,145
+North,Widget A,Electronics,2025-03,14100,282
+North,Widget B,Electronics,2025-03,10900,218
+South,Gadget X,Home,2025-03,8100,203
+South,Gadget Y,Home,2025-03,6200,155
+East,Widget A,Electronics,2025-04,15000,300
+East,Widget B,Electronics,2025-04,11500,230
+West,Gadget X,Home,2025-04,8400,210
+West,Gadget Y,Home,2025-04,6500,163

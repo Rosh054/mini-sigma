@@ -1,0 +1,75 @@
+.app { display: flex; min-height: 100vh; }
+
+.sidebar {
+  width: 240px;
+  background: #1f3864;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 0;
+}
+
+.sidebar-brand {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 0 20px 20px;
+  border-bottom: 1px solid rgba(255,255,255,0.12);
+}
+.brand-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.15);
+  display: grid;
+  place-items: center;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+.sidebar-brand h1 { font-size: 1rem; }
+.sidebar-brand p { font-size: 0.75rem; opacity: 0.75; }
+
+.nav-link {
+  display: block;
+  padding: 10px 20px;
+  color: rgba(255,255,255,0.8);
+  font-size: 0.9rem;
+}
+.nav-link:hover, .nav-link.active {
+  background: rgba(255,255,255,0.12);
+  color: white;
+}
+
+.sidebar-footer {
+  margin-top: auto;
+  padding: 16px 20px;
+  display: grid;
+  gap: 8px;
+}
+.user-chip { font-size: 0.85rem; opacity: 0.9; }
+.api-link { font-size: 0.8rem; opacity: 0.75; }
+
+.main-content { flex: 1; padding: 24px 28px; overflow: auto; }
+.page-header { margin-bottom: 20px; }
+.page-header h2 { font-size: 1.5rem; color: #1f3864; }
+.page-header p { color: #64748b; }
+
+.chip-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip {
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+.chip.active { background: #1f3864; color: white; border-color: #1f3864; }
+
+.filter-builder { margin: 12px 0; display: grid; gap: 8px; }
+.filter-row { display: grid; grid-template-columns: 1fr 140px 1fr auto; gap: 8px; }
+.widget-editor { display: grid; gap: 8px; margin: 12px 0; padding: 12px; background: #f8fafc; border-radius: 8px; }
+.grid-form { display: grid; grid-template-columns: 140px 1fr; gap: 10px 12px; align-items: center; }
+.full-width { grid-column: 1 / -1; }
+.table-wrap { overflow: auto; }
+.upload-form { display: grid; gap: 10px; max-width: 520px; }
+.checkbox { display: flex; align-items: center; gap: 8px; font-size: 0.9rem; }
